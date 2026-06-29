@@ -1,7 +1,7 @@
 import sqlite3
 from aiogram import Bot, Dispatcher, executor, types
 
-API_TOKEN = "8976520207:AAFwgYepbXA5UdFFxlgbwvoZb95xmgIJHUA"
+API_TOKEN = os.getenv("8976520207:AAFwgYepbXA5UdFFxlgbwvoZb95xmgIJHUA")  # ✅ FIXED
 ADMIN_ID = 5582627293
 
 bot = Bot(token=API_TOKEN)
